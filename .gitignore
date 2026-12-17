@@ -74,3 +74,12 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+
+# Local-only files on this PC (not part of the base project)
+# Obsidian knowledge vault
+Docs
+# Claude Code instructions
+CLAUDE.md
+# Unreal MCP: server config and compiled MCPUnreal plugin
+.mcp.json
+Plugins/
